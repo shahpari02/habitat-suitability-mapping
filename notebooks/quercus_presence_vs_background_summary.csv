@@ -1,0 +1,4 @@
+Feature,Mean (Presence),Mean (Background),Std Dev (Presence),Std Dev (Background),T-statistic,P-value
+elevation,626.51,590.11,348.38,444.66,2.22,0.0268
+precip_mm,446.21,354.86,81.64,142.26,19.16,7.09e-75
+temp_c,16.45,17.3,1.04,2.4,-11.07,1.74e-27
